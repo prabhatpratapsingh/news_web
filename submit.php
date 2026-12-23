@@ -19,7 +19,7 @@ if (isset($_POST['submit'])) {
         }
     }
 
-    $query = "INSERT INTO `admin` (`sname`, `email`, `password`, `image`)
+    $query = "INSERT INTO `admin` (`name`, `email`, `password`, `image`)
               VALUES ('$name', '$email', '$password', '$image_path')";
 
     $result = mysqli_query($connection, $query);
